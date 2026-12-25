@@ -1,0 +1,8 @@
+{application, ch02_one_run, [
+    {description, "Chapter 2: one run, one supervision tree"},
+    {vsn, git},
+    {registered, []},
+    {applications, [kernel, stdlib, gakudan]},
+    {env, []},
+    {licenses, ["Apache-2.0"]}
+]}.
