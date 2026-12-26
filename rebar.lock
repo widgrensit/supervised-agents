@@ -1,15 +1,14 @@
 {"1.2.0",
-[{<<"gakudan">>,
-  {git,"https://github.com/Taure/gakudan.git",
-       {ref,"c9a61dc0f864a94cbe9ab13a384dfdbff134b0fe"}},
-  0},
- {<<"kura">>,{pkg,<<"kura">>,<<"2.33.0">>},1},
+[{<<"gakudan">>,{pkg,<<"gakudan">>,<<"0.6.4">>},0},
+ {<<"kura">>,{pkg,<<"kura">>,<<"2.36.0">>},1},
  {<<"telemetry">>,{pkg,<<"telemetry">>,<<"1.4.3">>},1}]}.
 [
 {pkg_hash,[
- {<<"kura">>, <<"4E57DEF7BC30F71DE59DB757B7A71A8A74E766148143DE05BDF2B072F27B0F6D">>},
+ {<<"gakudan">>, <<"613FF2D3CB2B01744F92FEBE4AF1FB018B180B97DE47788DAF5813DB37067774">>},
+ {<<"kura">>, <<"C2B5ED592984E9AF43A19FFB8901B76AAA2790F63E89880743B6319A851167B7">>},
  {<<"telemetry">>, <<"D0333FA869361E6833D6FF8E806FF4D8553FE1332FCCE0AF86C7381951A1DC2F">>}]},
 {pkg_hash_ext,[
- {<<"kura">>, <<"7ED1E0A3C28FC7A44AF7AC631312482EEFCEDA515FF58E655D7C0FC6412DCF8E">>},
+ {<<"gakudan">>, <<"14C5D154F34A5BD3D25D42E443307FAC4B8CACFED2E26679DC62EA192B11F999">>},
+ {<<"kura">>, <<"83A4D25F72FA66FB6D92E91F916B1DACFDBDFD82054E4EF37C801327D3BB9BA4">>},
  {<<"telemetry">>, <<"17A63581CF2E832A238287F5FE6811E8CA1F333249F1376AD653164A3C4770D4">>}]}
 ].
