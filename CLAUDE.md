@@ -9,6 +9,6 @@ Code examples for the book *Supervised Agents: reliable AI agents on Erlang/OTP*
 
 ## Rules
 - Daniel writes the book text. Code here is examples and tests only; never draft chapter prose in this repo.
-- Book libraries (gakudan, sekisho, bunko, saiten) are pinned by exact git tag, never a branch. Bumping a pin means re-running every chapter suite and checking the printed examples still match.
+- Book libraries come from Hex at an exact version (gakudan "0.6.4"; sekisho is the Hex package `sekisho_erl`), never a git branch. Bumping a pin means re-running every chapter suite and checking the printed examples still match.
 - Assert on what the library actually does, observed in a test run, not on what its docs or memory say.
 - Erlang first. Elixir versions of key examples go in the appendix app when it exists.
